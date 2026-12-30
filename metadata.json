@@ -1,0 +1,6 @@
+{
+  "name": "Eddie & Jessie | The Wedding Concierge",
+  "description": "Eddie and Jessie's wedding dinner monograph for Saturday, 9 January 2027 at New Lagoon Restaurant, Kota Laksamana, Melaka — featuring evening details, a 5-plate portrait gallery, and an interactive banquet hall floor plan and guest directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
